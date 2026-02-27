@@ -1,0 +1,30 @@
+{
+  "prices": [
+    {
+      "id": "price_1J1v6QJt4oMS0AxAVf1TMthm",
+      "active": true,
+      "currency": "usd",
+      "amount": 2100,
+      "product": {
+        "id": "prod_JfFbhiSmfD1lri",
+        "active": true,
+        "description": "TutorD Basic product plan, single user organization plan.  One Educator who can manage up to 30 students.",
+        "statement_descriptor": "TutorD Basic Monthly",
+        "name": "Basic"
+      }
+    },
+    {
+      "id": "price_1J1uwzJt4oMS0AxAYWt9e5Bz",
+      "active": true,
+      "currency": "usd",
+      "amount": 4900,
+      "product": {
+        "id": "prod_JfFRjmWlBpPjYX",
+        "active": true,
+        "description": "TutorD Team product, with admin insights feature and all of Basic features for all Educators.  Up to 150 students can be managed.",
+        "statement_descriptor": "TutorD Team Monthly",
+        "name": "Team"
+      }
+    }
+  ]
+}

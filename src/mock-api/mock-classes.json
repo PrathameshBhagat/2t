@@ -1,0 +1,636 @@
+[
+  {
+    "id": "6206ec2c3b6623833ce46439",
+    "title": "CLASS LBUSD MLA <> TDS",
+    "totalClassScore": "174.5",
+    "totalClassScaledScore": "0.277",
+    "totalClassEngagementScore": "0.03",
+    "maxClassPossibleScore": "240.0",
+    "studentEnrollments": [
+      "604134913725d40062624fd8",
+      "6206a2183b66237c7ee463a2",
+      "6206cc7a3b66232649e463ae",
+      "6206cc983b6623928be463b0",
+      "6206ccaf3b66232c8fe463b2",
+      "6206cd483b6623ed78e463b4",
+      "6206cd6a3b66232206e463b6",
+      "6206cd8e3b6623b430e463b8",
+      "6206cdac3b66230966e463ba",
+      "6206cdbf3b6623eb72e463bc",
+      "6206cdd13b6623cd5de463be",
+      "6206cde03b66239a4be463c0",
+      "6206cdf13b6623b6cae463c2",
+      "6206ce123b66231be9e463c6",
+      "6206ce223b6623fb9fe463c8",
+      "6206cea73b6623a8a6e463ca",
+      "6206cebd3b66232f55e463cc",
+      "6206ced63b66234fd4e463ce",
+      "6206cf2e3b662342dee463d0",
+      "6206cf413b66236a04e463d2",
+      "6206cf543b6623dd7ae463d4",
+      "6206cf6c3b66231dc4e463d6",
+      "6206cf813b66232cd0e463d8",
+      "6206cf933b66238927e463da",
+      "6206cfa43b6623d6f6e463dc",
+      "6206cfca3b66231a7ee463de",
+      "6206cfe13b6623b27fe463e0",
+      "6206cff03b662370fbe463e2",
+      "6206d0103b66239bcae463e6"
+    ],
+    "tutorGroups": [
+      {
+        "id": "6209486e3b6623b144e46440",
+        "title": "TUTOR-GROUP NTG-LBUSD",
+        "activeSession": false,
+        "totalScore": "100",
+        "totalScaledScore": "0.50",
+        "totalEngagementScore": "0.50",
+        "students": ["604134913725d40062624fd8"],
+        "maxPossibleScore": "200",
+        "tutorSessions": [
+          {
+            "id": "tutorSessionId",
+            "status": "completed",
+            "totalScore": "87",
+            "totalScaledScore": "0.414",
+            "maxPossibleIndividualScore": "120.0",
+            "averageEngagementScore": "0.486",
+            "studentPerformance": {
+              "604134913725d40062624fd8": {
+                "totalScore": "100.0",
+                "totalEngagementScore": "0.700"
+              }
+            }
+          },
+          {
+            "id": "tutorSessionIds",
+            "status": "active",
+            "totalScore": "80",
+            "totalScaledScore": "0.414",
+            "maxPossibleIndividualScore": "120.0",
+            "averageEngagementScore": "0.486",
+            "studentPerformance": {
+              "604134913725d40062624fd8": {
+                "totalScore": "100.0",
+                "totalEngagementScore": "0.160"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "62098d7d88ea29fb4ff6efc2",
+        "title": "TUTOR-GROUP LBUSD-TG-001",
+        "totalScore": "60",
+        "activeSession": false,
+        "totalScaledScore": "0.230",
+        "maxPossibleScore": "170",
+        "totalEngagementScore": "0.2",
+        "students": [
+          "604134913725d40062624fd8",
+          "6206cc7a3b66232649e463ae",
+          "6206cc983b6623928be463b0",
+          "6206ccaf3b66232c8fe463b2",
+          "6206cd483b6623ed78e463b4",
+          "6206cd6a3b66232206e463b6",
+          "6206cd8e3b6623b430e463b8",
+          "6206cdac3b66230966e463ba",
+          "6206cdbf3b6623eb72e463bc",
+          "6206cdd13b6623cd5de463be",
+          "6206cde03b66239a4be463c0",
+          "6206cdf13b6623b6cae463c2",
+          "6206ce123b66231be9e463c6",
+          "6206ce223b6623fb9fe463c8",
+          "6206cea73b6623a8a6e463ca"
+        ],
+        "tutorSessions": [
+          {
+            "id": "62098d7d88ea291739f6efc3",
+            "maxPossibleIndividualScore": "150",
+            "totalScore": "62.5",
+            "status": "completed",
+            "totalEngagementScore": "0.298",
+            "studentPerformance": {
+              "6206cdf13b6623b6cae463c2": {
+                "totalScore": "10.0",
+                "totalEngagementScore": "0.560"
+              },
+              "6206cd8e3b6623b430e463b8": {
+                "totalScore": "30.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cc983b6623928be463b0": {
+                "totalScore": "7",
+                "totalEngagementScore": "0.714"
+              },
+              "6206cc7a3b66232649e463ae": {
+                "totalScore": "14",
+                "totalEngagementScore": "1.000"
+              },
+              "604134913725d40062624fd8": {
+                "totalScore": "18",
+                "totalEngagementScore": "1.000"
+              },
+              "6206ccaf3b66232c8fe463b2": {
+                "totalScore": "90.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cd483b6623ed78e463b4": {
+                "totalScore": "14.5",
+                "totalEngagementScore": "1.000"
+              },
+              "6206cd6a3b66232206e463b6": {
+                "totalScore": "3.5",
+                "totalEngagementScore": "0.357"
+              },
+              "6206cdd13b6623cd5de463be": {
+                "totalScore": "3.5",
+                "totalEngagementScore": "0.357"
+              },
+              "6206cdac3b66230966e463ba": {
+                "totalScore": "0.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cdbf3b6623eb72e463bc": {
+                "totalScore": "60.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cde03b66239a4be463c0": {
+                "totalScore": "4",
+                "totalEngagementScore": "0.286"
+              },
+              "6206ce123b66231be9e463c6": {
+                "totalScore": "5",
+                "totalEngagementScore": "1.000"
+              },
+              "6206ce223b6623fb9fe463c8": {
+                "totalScore": "10.5",
+                "totalEngagementScore": "0.857"
+              },
+              "6206cea73b6623a8a6e463ca": {
+                "totalScore": "7",
+                "totalEngagementScore": "0.714"
+              }
+            }
+          },
+          {
+            "id": "62098d7d88ea291739f6efc3ss",
+            "maxPossibleIndividualScore": "150",
+            "totalScore": "62.5",
+            "status": "completed",
+            "totalEngagementScore": "0.298",
+            "studentPerformance": {
+              "6206cdf13b6623b6cae463c2": {
+                "totalScore": "10.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cd8e3b6623b430e463b8": {
+                "totalScore": "30.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cc983b6623928be463b0": {
+                "totalScore": "7",
+                "totalEngagementScore": "0.714"
+              },
+              "6206cc7a3b66232649e463ae": {
+                "totalScore": "14",
+                "totalEngagementScore": "1.000"
+              },
+              "604134913725d40062624fd8": {
+                "totalScore": "18",
+                "totalEngagementScore": "1.000"
+              },
+              "6206ccaf3b66232c8fe463b2": {
+                "totalScore": "90.0",
+                "totalEngagementScore": "0.400"
+              },
+              "6206cd483b6623ed78e463b4": {
+                "totalScore": "14.5",
+                "totalEngagementScore": "1.000"
+              },
+              "6206cd6a3b66232206e463b6": {
+                "totalScore": "3.5",
+                "totalEngagementScore": "0.357"
+              },
+              "6206cdd13b6623cd5de463be": {
+                "totalScore": "3.5",
+                "totalEngagementScore": "0.357"
+              },
+              "6206cdac3b66230966e463ba": {
+                "totalScore": "0.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cdbf3b6623eb72e463bc": {
+                "totalScore": "60.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cde03b66239a4be463c0": {
+                "totalScore": "4",
+                "totalEngagementScore": "0.286"
+              },
+              "6206ce123b66231be9e463c6": {
+                "totalScore": "5",
+                "totalEngagementScore": "1.000"
+              },
+              "6206ce223b6623fb9fe463c8": {
+                "totalScore": "10.5",
+                "totalEngagementScore": "0.857"
+              },
+              "6206cea73b6623a8a6e463ca": {
+                "totalScore": "7",
+                "totalEngagementScore": "0.714"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "62098dbe88ea294248f6efc8",
+        "title": "TUTOR-GROUP LBUSD-TG-002",
+        "totalScore": "45.2",
+        "activeSession": false,
+        "maxPossibleScore": "130",
+        "totalScaledScore": "0.110",
+        "totalEngagementScore": "0.07",
+        "students": [
+          "6206a2183b66237c7ee463a2",
+          "6206cea73b6623a8a6e463ca",
+          "6206cebd3b66232f55e463cc",
+          "6206ced63b66234fd4e463ce",
+          "6206cf2e3b662342dee463d0",
+          "6206cf413b66236a04e463d2",
+          "6206cf543b6623dd7ae463d4",
+          "6206cf6c3b66231dc4e463d6",
+          "6206cf813b66232cd0e463d8",
+          "6206cf933b66238927e463da",
+          "6206cfa43b6623d6f6e463dc",
+          "6206cfca3b66231a7ee463de",
+          "6206cfe13b6623b27fe463e0",
+          "6206cff03b662370fbe463e2",
+          "6206d0103b66239bcae463e6"
+        ],
+        "tutorSessions": [
+          {
+            "id": "62098dbe88ea293cb7f6efc9",
+            "totalScore": "87.5",
+            "status": "completed",
+            "maxPossibleIndividualScore": "180",
+            "totalEngagementScore": "0.417",
+            "studentPerformance": {
+              "6206cfa43b6623d6f6e463dc": {
+                "totalScore": "100.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cfe13b6623b27fe463e0": {
+                "totalScore": "0.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cf933b66238927e463da": {
+                "totalScore": "0.5",
+                "totalEngagementScore": "0.142"
+              },
+              "6206d0103b66239bcae463e6": {
+                "totalScore": "0.5",
+                "totalEngagementScore": "0.142"
+              },
+              "6206ced63b66234fd4e463ce": {
+                "totalScore": "1.0",
+                "totalEngagementScore": "0.285"
+              },
+              "6206cf543b6623dd7ae463d4": {
+                "totalScore": "4.0",
+                "totalEngagementScore": "0.285"
+              },
+              "6206cea73b6623a8a6e463ca": {
+                "totalScore": "5.5",
+                "totalEngagementScore": "0.571"
+              },
+              "6206cf6c3b66231dc4e463d6": {
+                "totalScore": "5.5",
+                "totalEngagementScore": "0.714"
+              },
+              "6206a2183b66237c7ee463a2": {
+                "totalScore": "7.0",
+                "totalEngagementScore": "0.714"
+              },
+              "6206cff03b662370fbe463e2": {
+                "totalScore": "8.0",
+                "totalEngagementScore": "1.000"
+              },
+              "6206cf2e3b662342dee463d0": {
+                "totalScore": "10.0",
+                "totalEngagementScore": "0.714"
+              },
+              "6206cfca3b66231a7ee463de": {
+                "totalScore": "10.0",
+                "totalEngagementScore": "0.714"
+              },
+              "6206cf813b66232cd0e463d8": {
+                "totalScore": "10.5",
+                "totalEngagementScore": "0.571"
+              },
+              "6206cebd3b66232f55e463cc": {
+                "totalScore": "11.0",
+                "totalEngagementScore": "1.000"
+              },
+              "6206cf413b66236a04e463d2": {
+                "totalScore": "14.0",
+                "totalEngagementScore": "1.000"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "62098dbe88ea294248f6efc8ss",
+        "title": "TUTOR-GROUP LBUSD-TG-003",
+        "totalScore": "46.8",
+        "activeSession": false,
+        "maxPossibleScore": "110",
+        "totalScaledScore": "0.680",
+        "totalEngagementScore": "0.350",
+        "students": [
+          "6206a2183b66237c7ee463a2",
+          "6206cea73b6623a8a6e463ca",
+          "6206cebd3b66232f55e463cc"
+        ],
+        "tutorSessions": [
+          {
+            "id": "62098dbe88ea293cb7f6efc9",
+            "totalScore": "87.5",
+            "status": "completed",
+            "maxPossibleIndividualScore": "180",
+            "totalEngagementScore": "0.417",
+            "studentPerformance": {
+              "6206cea73b6623a8a6e463ca": {
+                "totalScore": "5.5",
+                "totalEngagementScore": "0.571"
+              },
+              "6206a2183b66237c7ee463a2": {
+                "totalScore": "7.0",
+                "totalEngagementScore": "0.714"
+              },
+              "6206cebd3b66232f55e463cc": {
+                "totalScore": "11.0",
+                "totalEngagementScore": "1.000"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6206ec2c3b6623833ce464322",
+    "title": "CLASS TEST LBUSD MLA <> TDS",
+    "maxClassPossibleScore": "200",
+    "totalClassScore": "150.0",
+    "activeSession": false,
+    "totalClassScaledScore": "0.123",
+    "totalClassEngagementScore": "0.238",
+    "studentEnrollments": [
+      "604134913725d40062624fd8",
+      "6206a2183b66237c7ee463a2",
+      "6206cc7a3b66232649e463ae",
+      "6206cc983b6623928be463b0",
+      "6206ccaf3b66232c8fe463b2",
+      "6206cd483b6623ed78e463b4",
+      "6206cd6a3b66232206e463b6",
+      "6206cd8e3b6623b430e463b8",
+      "6206cdac3b66230966e463ba",
+      "6206cdbf3b6623eb72e463bc",
+      "6206cdd13b6623cd5de463be"
+    ],
+    "tutorGroups": [
+      {
+        "id": "6209486e3b6623b144e46442",
+        "title": "TUTOR-GROUP TEST NTG-LBUSD",
+        "totalScore": "40",
+        "activeSession": false,
+        "maxPossibleScore": "100",
+        "totalScaledScore": "0.20",
+        "totalEngagementScore": "0.40",
+        "students": ["604134913725d40062624fd8"],
+        "tutorSessions": [
+          {
+            "id": "tutorSessionId",
+            "totalScore": "0.0",
+            "status": "completed",
+            "maxPossibleIndividualScore": "100",
+            "totalEngagementScore": "0.000",
+            "studentPerformance": {
+              "604134913725d40062624fd8": {
+                "totalScore": "100.0",
+                "totalEngagementScore": "0.000"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "62098d7d88ea29fb4ff6efc3",
+        "title": "TUTOR-GROUP TEST LBUSD-TG-001",
+        "totalScore": "70",
+        "activeSession": false,
+        "maxPossibleScore": "120",
+        "totalScaledScore": "0.45",
+        "totalEngagementScore": "0.220",
+        "students": [
+          "604134913725d40062624fd8",
+          "6206cc7a3b66232649e463ae",
+          "6206cc983b6623928be463b0",
+          "6206ccaf3b66232c8fe463b2",
+          "6206cd483b6623ed78e463b4",
+          "6206cd6a3b66232206e463b6",
+          "6206cd8e3b6623b430e463b8",
+          "6206cdac3b66230966e463ba",
+          "6206cdbf3b6623eb72e463bc",
+          "6206cdd13b6623cd5de463be",
+          "6206cde03b66239a4be463c0",
+          "6206cdf13b6623b6cae463c2",
+          "6206ce123b66231be9e463c6",
+          "6206ce223b6623fb9fe463c8",
+          "6206cea73b6623a8a6e463ca"
+        ],
+        "tutorSessions": [
+          {
+            "id": "62098d7d88ea291739f6efc5",
+            "totalScore": "62.5",
+            "status": "completed",
+            "maxPossibleIndividualScore": "100",
+            "totalEngagementScore": "0.298",
+            "studentPerformance": {
+              "6206cdf13b6623b6cae463c2": {
+                "totalScore": "0.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cd8e3b6623b430e463b8": {
+                "totalScore": "100.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cc983b6623928be463b0": {
+                "totalScore": "7",
+                "totalEngagementScore": "0.714"
+              },
+              "6206cc7a3b66232649e463ae": {
+                "totalScore": "14",
+                "totalEngagementScore": "1.000"
+              },
+              "604134913725d40062624fd8": {
+                "totalScore": "18",
+                "totalEngagementScore": "1.000"
+              },
+              "6206ccaf3b66232c8fe463b2": {
+                "totalScore": "50.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cd483b6623ed78e463b4": {
+                "totalScore": "14.5",
+                "totalEngagementScore": "1.000"
+              },
+              "6206cd6a3b66232206e463b6": {
+                "totalScore": "3.5",
+                "totalEngagementScore": "0.357"
+              },
+              "6206cdd13b6623cd5de463be": {
+                "totalScore": "3.5",
+                "totalEngagementScore": "0.357"
+              },
+              "6206cdac3b66230966e463ba": {
+                "totalScore": "0.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cdbf3b6623eb72e463bc": {
+                "totalScore": "0.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cde03b66239a4be463c0": {
+                "totalScore": "4",
+                "totalEngagementScore": "0.286"
+              },
+              "6206ce123b66231be9e463c6": {
+                "totalScore": "5",
+                "totalEngagementScore": "1.000"
+              },
+              "6206ce223b6623fb9fe463c8": {
+                "totalScore": "10.5",
+                "totalEngagementScore": "0.857"
+              },
+              "6206cea73b6623a8a6e463ca": {
+                "totalScore": "7",
+                "totalEngagementScore": "0.714"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "62098dbe88ea294248f6efc9",
+        "title": "TUTOR-GROUP TEST LBUSD-TG-002",
+        "totalScore": "0",
+        "activeSession": false,
+        "maxPossibleScore": "100",
+        "totalScaledScore": "0.340",
+        "totalEngagementScore": "0.140",
+        "students": [
+          "6206a2183b66237c7ee463a2",
+          "6206cea73b6623a8a6e463ca",
+          "6206cebd3b66232f55e463cc",
+          "6206ced63b66234fd4e463ce",
+          "6206cf2e3b662342dee463d0",
+          "6206cf413b66236a04e463d2",
+          "6206cf543b6623dd7ae463d4",
+          "6206cf6c3b66231dc4e463d6",
+          "6206cf813b66232cd0e463d8",
+          "6206cf933b66238927e463da",
+          "6206cfa43b6623d6f6e463dc",
+          "6206cfca3b66231a7ee463de",
+          "6206cfe13b6623b27fe463e0",
+          "6206cff03b662370fbe463e2",
+          "6206d0103b66239bcae463e6"
+        ],
+        "tutorSessions": [
+          {
+            "id": "62098dbe88ea293cb7f6efc9",
+            "totalScore": "87.5",
+            "status": "completed",
+            "maxPossibleIndividualScore": "100",
+            "totalEngagementScore": "0.417",
+            "studentPerformance": {
+              "6206cfa43b6623d6f6e463dc": {
+                "totalScore": "0.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cfe13b6623b27fe463e0": {
+                "totalScore": "0.0",
+                "totalEngagementScore": "0.000"
+              },
+              "6206cf933b66238927e463da": {
+                "totalScore": "0.5",
+                "totalEngagementScore": "0.142"
+              },
+              "6206d0103b66239bcae463e6": {
+                "totalScore": "0.5",
+                "totalEngagementScore": "0.142"
+              },
+              "6206ced63b66234fd4e463ce": {
+                "totalScore": "1.0",
+                "totalEngagementScore": "0.285"
+              },
+              "6206cf543b6623dd7ae463d4": {
+                "totalScore": "4.0",
+                "totalEngagementScore": "0.285"
+              },
+              "6206cea73b6623a8a6e463ca": {
+                "totalScore": "5.5",
+                "totalEngagementScore": "0.571"
+              },
+              "6206cf6c3b66231dc4e463d6": {
+                "totalScore": "5.5",
+                "totalEngagementScore": "0.714"
+              },
+              "6206a2183b66237c7ee463a2": {
+                "totalScore": "7.0",
+                "totalEngagementScore": "0.714"
+              },
+              "6206cff03b662370fbe463e2": {
+                "totalScore": "8.0",
+                "totalEngagementScore": "1.000"
+              },
+              "6206cf2e3b662342dee463d0": {
+                "totalScore": "10.0",
+                "totalEngagementScore": "0.714"
+              },
+              "6206cfca3b66231a7ee463de": {
+                "totalScore": "10.0",
+                "totalEngagementScore": "0.714"
+              },
+              "6206cf813b66232cd0e463d8": {
+                "totalScore": "10.5",
+                "totalEngagementScore": "0.571"
+              },
+              "6206cebd3b66232f55e463cc": {
+                "totalScore": "11.0",
+                "totalEngagementScore": "1.000"
+              },
+              "6206cf413b66236a04e463d2": {
+                "totalScore": "14.0",
+                "totalEngagementScore": "1.000"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "6206ec2c3b6623833ce4643464",
+    "title": "CLASS TEST WITHOUT TUTOR GROUPS",
+    "maxClassPossibleScore": "220",
+    "totalClassScore": "150.0",
+    "totalClassScaledScore": "0.123",
+    "totalClassEngagementScore": "0.238",
+    "studentEnrollments": ["604134913725d40062624fd8"],
+    "tutorGroups": []
+  }
+]

@@ -1,0 +1,4 @@
+# Ignore everything except JS files
+*
+!*.js
+!*.jsx

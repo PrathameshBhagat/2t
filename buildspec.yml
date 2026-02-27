@@ -1,0 +1,67 @@
+# Do not change version. This is the version of aws buildspec, not the version of your buldspec file.
+version: 0.2
+
+env:
+  shell: bash
+phases:
+  install:
+    runtime-versions:
+      nodejs: 14.21.3
+    commands:
+      - echo "=========================================="
+      - echo "Installing Dependencies"
+      - echo "=========================================="
+      - echo "Node version:" $(node --version)
+      - echo "NPM version:" $(npm --version)
+      - echo "Installing Infisical CLI..."
+      - curl -1sLf 'https://dl.cloudsmith.io/public/infisical/infisical-cli/setup.rpm.sh' | sudo -E bash
+      - sudo yum install -y infisical
+      - infisical --version
+      - echo running npm install command
+      - npm install
+  pre_build:
+    commands:
+      - echo "Authenticating with Infisical (AWS IAM)..."
+      - export INFISICAL_TOKEN=$(infisical login --method=aws-iam --machine-identity-id=$INFISICAL_MACHINE_IDENTITY_ID --plain --silent)
+      - |
+        if [ -z "$INFISICAL_TOKEN" ]; then
+          echo "ERROR: Infisical authentication failed"
+          exit 1
+        fi
+      - echo "✓ Authenticated with Infisical"
+  build:
+    on-failure: ABORT
+    commands:
+      - echo "=========================================="
+      - echo "Building React App"
+      - echo "=========================================="
+      - echo Build started on `date`
+      # CRITICAL: Increase Node memory for build (fixes out of memory error)
+      - export NODE_OPTIONS="--max-old-space-size=3072"
+      - echo "Node memory limit set to 3GB"
+      - export REACT_APP_CODEBUILD_BUILD_NUMBER=$CODEBUILD_BUILD_NUMBER
+      - export REACT_APP_GIT_TAG=${CODEBUILD_RESOLVED_SOURCE_VERSION:0:7}
+      - infisical run --projectId=$INFISICAL_PROJECT_ID --env=$INFISICAL_ENV --path=$INFISICAL_SECRET_PATH -- npm run build
+      - echo "✅ Build completed successfully ✅"
+      - echo "Build finished on $(date) 🏁🏁"
+  post_build:
+    commands:
+      - echo "=========================================="
+      - echo "Post Build React App"
+      - echo "*** Deploy $INFISICAL_ENV ***"
+      - echo "=========================================="
+      - echo "Deploying to S3:" $SBX_S3_BUCKET
+      - aws s3 sync --delete ./build $SBX_S3_BUCKET/
+      - echo "✅ S3 deployment complete ✅"
+      - echo "Invalidating CloudFront:" $SBX_CF_DIST_ID
+      - aws cloudfront create-invalidation --distribution-id $SBX_CF_DIST_ID --paths "/*"
+      - echo "✅ CloudFront invalidation created ✅"
+      - ls -la build/
+      - echo "Build artifact size:" $(du -sh build/)
+artifacts:
+  files:
+    - '**/*'
+  base-directory: build
+cache:
+  paths:
+  - 'node_modules/**/*'

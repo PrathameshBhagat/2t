@@ -1,0 +1,82 @@
+name: Build App => Infisical => S3 + Cloudfront
+
+on:
+  push:
+    branches:
+      - demo
+
+permissions:
+  id-token : write
+  contents : read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      #----------------------------------------
+      # Get the latest source code commited (check it out)
+      #----------------------------------------
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      #----------------------------------------
+      # Authenticate to Infisical using OIDC Auth
+      #----------------------------------------
+      - name: Load secrets from Infisical
+        uses: Infisical/secrets-action@v1.0.9
+        with:
+          method: oidc
+          identity-id: ${{secrets.INFISICAL_MACHINE_IDENTITY_ID}}
+          project-slug: 2t-ui
+          env-slug: dev
+          export-type: env
+
+      #----------------------------------------
+      # Start building React App, Set up node js
+      #----------------------------------------
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 14
+          cache: npm
+
+      #----------------------------------------
+      # Build React app (with GIT_TAG env var)
+      #----------------------------------------
+      # (CI=false cause on true lint checks are strict so breaks the workflow)
+      #----------------------------------------
+      - name: Install dependencies
+        run: npm install
+
+      - name: Export short git commit hash (7 chars)
+        run: |
+          SHORT_SHA=$(git rev-parse --short=7 HEAD)
+          echo "REACT_APP_GIT_TAG=$SHORT_SHA" >> $GITHUB_ENV
+
+      - name: Build React app
+        run: CI=false npm run build
+
+      #----------------------------------------
+      # Authenticate with AWS Credentials
+      #----------------------------------------
+      - name: Authenticate with AWS Credentials
+        uses: aws-actions/configure-aws-credentials@v5.1.1
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: ${{ secrets.AWS_REGION }}
+
+      # ----------------------------------------
+      # Start Deploying to S3
+      # ----------------------------------------
+      - name: Upload to S3
+        run: aws s3 sync build/ s3://${{ secrets.AWS_S3_BUCKET_NAME }} --delete
+
+      # ----------------------------------------
+      # Invalidate CloudFront Cache
+      # ----------------------------------------
+      - name: Invalidate CloudFront Cache
+        run: |
+              aws cloudfront create-invalidation \
+              --distribution-id ${{ secrets.CLOUDFRONT_DIST_ID }} \
+              --paths "/*"
